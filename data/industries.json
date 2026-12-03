@@ -1,0 +1,68 @@
+[
+  {
+    "title": "E-Commerce",
+    "desc": "Digital commerce platforms, inventory systems, customer experiences and integrations.",
+    "metrics": "Sub-second checkout, high concurrency cart management, multi-gateway payment routing.",
+    "useCases": [
+      "Custom D2C Storefronts",
+      "Multi-Vendor Marketplaces",
+      "Warehouse & Inventory Sync",
+      "Dynamic Pricing Systems"
+    ]
+  },
+  {
+    "title": "Education",
+    "desc": "Learning platforms, academic systems, student management and digital education tools.",
+    "metrics": "Secure content delivery, scalable video streaming, automated grading, LMS compliance.",
+    "useCases": [
+      "Learning Management Systems",
+      "Live Interactive Classrooms",
+      "Automated Assessment Engines",
+      "Institutional Portals"
+    ]
+  },
+  {
+    "title": "Enterprise",
+    "desc": "Business applications, automation, dashboards, integrations and internal platforms.",
+    "metrics": "Role-based access control, SOC2-aligned architectures, comprehensive audit trails.",
+    "useCases": [
+      "Internal Operations Portals",
+      "Custom ERP Solutions",
+      "Automated Document Workflows",
+      "Executive BI Dashboards"
+    ]
+  },
+  {
+    "title": "Healthcare & Services",
+    "desc": "Digital platforms, workflow systems, automation and customer-facing applications.",
+    "metrics": "Strict data privacy standards, HIPAA-ready infrastructure, resilient uptime.",
+    "useCases": [
+      "Patient Scheduling Portals",
+      "Secure Telehealth Interfaces",
+      "Clinical Workflow Automation",
+      "Encrypted Records Management"
+    ]
+  },
+  {
+    "title": "Startups",
+    "desc": "Product engineering, MVP development, infrastructure and technology strategy.",
+    "metrics": "Rapid time-to-market, lean scalable architecture, investor-ready technical foundations.",
+    "useCases": [
+      "Rapid MVP Prototyping",
+      "Scalable Cloud Architecture",
+      "Tech Diligence Preparation",
+      "Product-Market Fit Iterations"
+    ]
+  },
+  {
+    "title": "Creative & Digital Businesses",
+    "desc": "Platforms, applications, automation and digital experiences.",
+    "metrics": "High-resolution media streaming, CDN edge caching, rich interactive animations.",
+    "useCases": [
+      "Artist Portfolios & Galleries",
+      "Digital Media Networks",
+      "Interactive Web Experiences",
+      "Creator Monetization Hubs"
+    ]
+  }
+]

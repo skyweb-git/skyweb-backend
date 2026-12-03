@@ -1,0 +1,50 @@
+[
+  {
+    "category": "Languages & Frameworks",
+    "items": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "Node.js",
+      "Express.js",
+      "FastAPI",
+      "React",
+      "React Native"
+    ]
+  },
+  {
+    "category": "AI, Machine Learning & Data",
+    "items": [
+      "AI / ML",
+      "TensorFlow",
+      "PyTorch",
+      "LLM Integration",
+      "RAG Pipelines",
+      "Data Analytics"
+    ]
+  },
+  {
+    "category": "Databases & Storage",
+    "items": [
+      "MongoDB",
+      "PostgreSQL",
+      "Redis",
+      "Firebase",
+      "Elasticsearch",
+      "Prisma ORM"
+    ]
+  },
+  {
+    "category": "Cloud, DevOps & Infrastructure",
+    "items": [
+      "AWS",
+      "Docker",
+      "Nginx",
+      "DigitalOcean",
+      "Vercel",
+      "Cloud Infrastructure",
+      "CI/CD Pipelines",
+      "APIs"
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "id": "nano-profiles",
+    "title": "Nano Profiles",
+    "desc": "Digital profile and business identity platform engineered for professionals and digital-first enterprises.",
+    "fullDesc": "Nano Profiles was engineered to solve digital identity fragmentation for modern enterprises. Built with a reactive frontend and high-concurrency microservices, it enables millions of professionals to create verified digital profiles, integrate payment gateways, and manage brand credentials seamlessly.",
+    "tags": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "gradient": "linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%)",
+    "badge": "Identity Platform",
+    "category": "Digital Identity",
+    "image": "/assets/nano-profiles.png",
+    "imgClass": "object-contain bg-[#09090b] p-6",
+    "deliverables": [
+      "High-speed identity resolution API",
+      "Real-time analytics dashboard",
+      "Custom QR and NFC device integrations",
+      "Multi-tenant cloud architecture"
+    ]
+  },
+  {
+    "id": "craft-hindustan",
+    "title": "Craft Hindustan",
+    "desc": "High-performance e-commerce platform connecting customers with authentic handmade artisanal products at scale.",
+    "fullDesc": "Craft Hindustan empowers local Indian artisans by bringing handmade heritage goods to a worldwide audience. We architected a fault-tolerant marketplace capable of handling flash sales, geo-localized currency conversion, automated shipping carrier integrations, and frictionless one-click checkout.",
+    "tags": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "gradient": "linear-gradient(135deg, #064e3b 0%, #0f172a 100%)",
+    "badge": "E-Commerce",
+    "category": "Artisanal Commerce",
+    "image": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80",
+    "imgClass": "object-cover",
+    "deliverables": [
+      "Optimized sub-second mobile checkout",
+      "Automated vendor inventory portal",
+      "Real-time shipping & GST calculation engine",
+      "High-res media optimization and CDN edge delivery"
+    ]
+  },
+  {
+    "id": "art-artist",
+    "title": "ART ARTIST",
+    "desc": "Global digital platform and interactive portfolio network for contemporary artists and creative communities.",
+    "fullDesc": "ART ARTIST is an international digital ecosystem and interactive portfolio network built for visionary contemporary artists, galleries, and collectors. The platform combines ultra-crisp visual presentation with digital provenance tracking, commission management, and interactive community networking.",
+    "tags": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "gradient": "linear-gradient(135deg, #4c1d95 0%, #0f172a 100%)",
+    "badge": "Creative Network",
+    "category": "Creative Platform",
+    "image": "/assets/art-artist.png",
+    "imgClass": "object-contain bg-[#f8fafc] p-6",
+    "deliverables": [
+      "High-fidelity digital art exhibition room",
+      "Artist verification and attribution records",
+      "Direct commissioner bidding engine",
+      "Global CDN asset streaming with lossless compression"
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "group": "Frontend & Mobile",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "React Native",
+      "Tailwind CSS",
+      "Redux / Zustand"
+    ],
+    "useCase": "Modern responsive web applications, cross-platform mobile apps, and fluid enterprise administrative dashboards."
+  },
+  {
+    "group": "Backend & APIs",
+    "technologies": [
+      "Node.js",
+      "Express",
+      "Python",
+      "RESTful APIs",
+      "GraphQL",
+      "Microservices"
+    ],
+    "useCase": "Scalable backend services, structured API contracts, webhook subsystems, and decoupled microservices."
+  },
+  {
+    "group": "Cloud & DevOps",
+    "technologies": [
+      "AWS (EC2, S3, RDS, IAM)",
+      "Docker",
+      "NGINX",
+      "Linux (Ubuntu/Debian)",
+      "GitHub Actions"
+    ],
+    "useCase": "Reliable cloud hosting, automated CI/CD deployment pipelines, reverse proxy routing, and zero-downtime releases."
+  },
+  {
+    "group": "Databases & Storage",
+    "technologies": [
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL",
+      "Redis Caching",
+      "Supabase"
+    ],
+    "useCase": "Relational data modeling, ACID transaction safety, in-memory caching layers, and automated backup routines."
+  },
+  {
+    "group": "AI & Intelligent Automation",
+    "technologies": [
+      "OpenAI API",
+      "Claude API",
+      "LangChain",
+      "Tesseract OCR",
+      "OpenCV",
+      "Python FastAPI"
+    ],
+    "useCase": "Context-aware conversational assistants, document OCR extraction, computer vision processing, and automated workflow triggers."
+  }
+]

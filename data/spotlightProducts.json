@@ -1,0 +1,61 @@
+[
+  {
+    "slug": "nano-profiles",
+    "href": "/capabilities/nano-profiles",
+    "title": "Nano Profiles™ (Smart Digital Identity)",
+    "status": "Live",
+    "blurb": "Contactless NFC/QR digital identity for campuses, dining, artists, and professionals — no app download required.",
+    "tech": [
+      "React",
+      "Node.js",
+      "NFC/QR",
+      "AWS",
+      "PostgreSQL"
+    ],
+    "implementation": "Dynamic profile pages, tap telemetry, institutional admin portals, CDN delivery, encrypted identity payloads."
+  },
+  {
+    "slug": "hashtalks",
+    "href": "/capabilities/hashtalks",
+    "title": "HashTalks",
+    "status": "Coming Soon",
+    "blurb": "Topic-driven realtime channels and knowledge feeds for developer and creator squads.",
+    "tech": [
+      "WebSockets",
+      "React",
+      "Node.js",
+      "Redis",
+      "Kafka-ready"
+    ],
+    "implementation": "Channel fabric, hashtag indexing, snippet sharing, CI bot hooks, E2E encrypted rooms."
+  },
+  {
+    "slug": "artube",
+    "href": "/capabilities/artube",
+    "title": "ArTube",
+    "status": "Coming Soon",
+    "blurb": "High-fidelity creative media platform for artists, animators, and studios.",
+    "tech": [
+      "React",
+      "CDN/Edge",
+      "Transcoding",
+      "Node.js",
+      "S3"
+    ],
+    "implementation": "Creator galleries, streaming pipelines, patronage flows, watermarking & rights tooling."
+  },
+  {
+    "slug": "art-coin",
+    "href": "/capabilities/art-coin",
+    "title": "Art Coin",
+    "status": "Coming Soon",
+    "blurb": "Creator-economy value layer for micro-tips, royalties, and patronage across SkyWeb products.",
+    "tech": [
+      "Ledger protocols",
+      "Smart contracts",
+      "APIs",
+      "React wallets UI"
+    ],
+    "implementation": "Royalty contracts, micro-tipping, fiat on/off-ramps, ecosystem hooks into ArTube & Nano Profiles."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "step": "01",
+    "name": "Discover",
+    "summary": "Requirements & technical audit",
+    "desc": "Clarify outcomes, map workflows and constraints, review existing systems, and define success metrics before design or code."
+  },
+  {
+    "step": "02",
+    "name": "Architect",
+    "summary": "System blueprint & contracts",
+    "desc": "Define service boundaries, data models, API contracts, security model, and delivery environments."
+  },
+  {
+    "step": "03",
+    "name": "Engineer",
+    "summary": "Modular agile delivery",
+    "desc": "Build in short sprints with typed code, reviews, automated tests, and continuous integration on every change."
+  },
+  {
+    "step": "04",
+    "name": "Deploy",
+    "summary": "Safe release & cutover",
+    "desc": "Stage, regress, then ship with zero-downtime patterns and rollback plans already rehearsed."
+  },
+  {
+    "step": "05",
+    "name": "Improve",
+    "summary": "Observe & iterate",
+    "desc": "Monitor production signals, tune performance and cost, and evolve features from real usage data."
+  }
+]

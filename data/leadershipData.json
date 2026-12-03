@@ -1,0 +1,554 @@
+{
+  "board": [
+    {
+      "id": "mohammed-rabbani-pasha",
+      "name": "Mohammed Rabbani Pasha",
+      "role": "Founder & Director",
+      "location": "Hyderabad, India",
+      "image": "/assets/rabbani-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/mohammed-rabbani-pasha-89b1b4419/",
+      "twitter": "https://twitter.com",
+      "email": "rabbani@skywebitsoltions.com",
+      "bio": "Founder & Director of SkyWeb IT Solutions. Leading company vision, core architectural engineering, and enterprise AI transformation globally. Recognized as an industry jury member at premier engineering hackathons across India.",
+      "focus": [
+        "Enterprise AI Architecture",
+        "Global Corporate Strategy",
+        "Engineering Governance",
+        "Strategic Client Alliances"
+      ]
+    },
+    {
+      "id": "tudigonda-vamshi",
+      "name": "Tudigonda Vamshi",
+      "role": "Co-Founder",
+      "location": "Hyderabad, India",
+      "image": "/assets/vamshi-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/tudigondavamshi/",
+      "twitter": "https://twitter.com",
+      "email": "tudigondavamshi@skywebitsolutions.com",
+      "bio": "Co-Founder of SkyWeb IT Solutions. Directing technical operations, systems engineering, multi-cloud reliability, and high-velocity product delivery across enterprise platforms.",
+      "focus": [
+        "Technical Operations",
+        "Cloud Infrastructure SLA",
+        "System Resiliency",
+        "High-Velocity Engineering"
+      ]
+    },
+    {
+      "id": "nimmalapudi-vikhyath",
+      "name": "Nimmalapudi Vikhyath",
+      "role": "Chief Financial Officer (CFO)",
+      "location": "Hyderabad, India",
+      "image": "/assets/vikhyath-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/vikhyath-nimmlapudi-7baa0626b/",
+      "twitter": "https://twitter.com",
+      "email": "nimmalapudivikhyath@skywebitsolutions.com",
+      "bio": "Chief Financial Officer at SkyWeb. Guiding fiscal discipline, multi-market capital allocation, commercial expansion, and fiduciary governance across international technology ventures.",
+      "focus": [
+        "Capital Allocation & Treasury",
+        "Enterprise SLA Commitments",
+        "Corporate Compliance",
+        "Fiscal Governance"
+      ]
+    },
+    {
+      "id": "arpan-varma",
+      "name": "Arpan Varma",
+      "role": "COO & AI Engineer",
+      "location": "Hyderabad, India",
+      "image": "/assets/arpan-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "arpan.varma@skywebitsolutions.com",
+      "bio": "Chief Operating Officer & AI Engineer at SkyWeb. Directing operational excellence, agile delivery frameworks, and building cutting-edge agentic AI workflows and machine learning systems.",
+      "focus": [
+        "Operational Strategy",
+        "AI & Machine Learning",
+        "Agentic Systems",
+        "Cross-Functional Execution"
+      ]
+    },
+    {
+      "id": "ch-kalyan",
+      "name": "CH Kalyan",
+      "role": "Backend Architecture & 3D Designer",
+      "location": "Hyderabad, India",
+      "image": "/assets/kalyan-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "kalyan@skywebitsolutions.com",
+      "bio": "Leading backend architecture, microservices infrastructure, and high-fidelity 3D modeling and immersive asset design at SkyWeb IT Solutions.",
+      "focus": [
+        "Backend Architecture",
+        "3D Design & Modeling",
+        "Microservices & APIs",
+        "System Performance"
+      ]
+    },
+    {
+      "id": "muskaan-fathima",
+      "name": "Muskaan Fathima",
+      "role": "UI/UX Developer",
+      "location": "Hyderabad, India",
+      "image": "/assets/muskaan-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/muskaan-fathima-630501357/",
+      "twitter": "https://twitter.com",
+      "email": "muskan@skywebitsolution.com",
+      "bio": "UI/UX Developer at SkyWeb. Shaping human-centered design systems, responsive web interfaces, and modern aesthetic frontend experiences for enterprise and digital solutions.",
+      "focus": [
+        "UI/UX Development",
+        "Design Systems",
+        "Interactive Prototyping",
+        "Frontend Architecture"
+      ]
+    },
+    {
+      "id": "uday-kumar-sangisetti",
+      "name": "Uday Kumar Sangisetti",
+      "role": "Client Management & Tech Consultant",
+      "location": "Hyderabad, India",
+      "image": "/assets/uday-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "uday.sangisetti@skywebitsolutions.com",
+      "bio": "Overseeing client relationship management, technical consulting, and strategic solution delivery across domestic and regional enterprise projects.",
+      "focus": [
+        "Client Management",
+        "Technical Consulting",
+        "Enterprise Solutions",
+        "Client Success & SLA"
+      ]
+    },
+    {
+      "id": "ian-tapiwa-chenjerai",
+      "name": "Ian Tapiwa Chenjerai",
+      "role": "Foreign Client Management & International Project Head",
+      "location": "Cape Town, South Africa",
+      "image": "/assets/ian-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/ian-chenjerai-a9b9a9384/",
+      "twitter": "https://twitter.com",
+      "email": "IanTapiwaChenjerai@skywebinternational.com",
+      "bio": "Heading SkyWeb's foreign client engagements and international project delivery, managing cross-border client accounts and global technology delivery teams across international markets.",
+      "focus": [
+        "Foreign Client Management",
+        "International Project Delivery",
+        "Cross-Border Partnerships",
+        "Global Account Strategy"
+      ]
+    }
+  ],
+  "executive": [
+    {
+      "id": "mohammed-rabbani-pasha",
+      "name": "Mohammed Rabbani Pasha",
+      "role": "Founder & Director",
+      "location": "Hyderabad, India",
+      "image": "/assets/rabbani-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/mohammed-rabbani-pasha-89b1b4419/",
+      "twitter": "https://twitter.com",
+      "email": "rabbani@skywebitsoltions.com",
+      "bio": "Founder & Director of SkyWeb IT Solutions. Leading company vision, core architectural engineering, and enterprise AI transformation globally. Recognized as an industry jury member at premier engineering hackathons across India.",
+      "focus": [
+        "Enterprise AI Architecture",
+        "Global Corporate Strategy",
+        "Engineering Governance",
+        "Strategic Client Alliances"
+      ]
+    },
+    {
+      "id": "tudigonda-vamshi",
+      "name": "Tudigonda Vamshi",
+      "role": "Co-Founder",
+      "location": "Hyderabad, India",
+      "image": "/assets/vamshi-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/tudigondavamshi/",
+      "twitter": "https://twitter.com",
+      "email": "tudigondavamshi@skywebitsolutions.com",
+      "bio": "Co-Founder of SkyWeb IT Solutions. Directing technical operations, systems engineering, multi-cloud reliability, and high-velocity product delivery across enterprise platforms.",
+      "focus": [
+        "Technical Operations",
+        "Cloud Infrastructure SLA",
+        "System Resiliency",
+        "High-Velocity Engineering"
+      ]
+    },
+    {
+      "id": "nimmalapudi-vikhyath",
+      "name": "Nimmalapudi Vikhyath",
+      "role": "Chief Financial Officer (CFO)",
+      "location": "Hyderabad, India",
+      "image": "/assets/vikhyath-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/vikhyath-nimmlapudi-7baa0626b/",
+      "twitter": "https://twitter.com",
+      "email": "nimmalapudivikhyath@skywebitsolutions.com",
+      "bio": "Chief Financial Officer at SkyWeb. Guiding fiscal discipline, multi-market capital allocation, commercial expansion, and fiduciary governance across international technology ventures.",
+      "focus": [
+        "Capital Allocation & Treasury",
+        "Enterprise SLA Commitments",
+        "Corporate Compliance",
+        "Fiscal Governance"
+      ]
+    },
+    {
+      "id": "arpan-varma",
+      "name": "Arpan Varma",
+      "role": "COO & AI Engineer",
+      "location": "Hyderabad, India",
+      "image": "/assets/arpan-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "arpan.varma@skywebitsolutions.com",
+      "bio": "Chief Operating Officer & AI Engineer at SkyWeb. Directing operational excellence, agile delivery frameworks, and building cutting-edge agentic AI workflows and machine learning systems.",
+      "focus": [
+        "Operational Strategy",
+        "AI & Machine Learning",
+        "Agentic Systems",
+        "Cross-Functional Execution"
+      ]
+    },
+    {
+      "id": "ch-kalyan",
+      "name": "CH Kalyan",
+      "role": "Backend Architecture & 3D Designer",
+      "location": "Hyderabad, India",
+      "image": "/assets/kalyan-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "kalyan@skywebitsolutions.com",
+      "bio": "Leading backend architecture, microservices infrastructure, and high-fidelity 3D modeling and immersive asset design at SkyWeb IT Solutions.",
+      "focus": [
+        "Backend Architecture",
+        "3D Design & Modeling",
+        "Microservices & APIs",
+        "System Performance"
+      ]
+    },
+    {
+      "id": "muskaan-fathima",
+      "name": "Muskaan Fathima",
+      "role": "UI/UX Developer",
+      "location": "Hyderabad, India",
+      "image": "/assets/muskaan-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/muskaan-fathima-630501357/",
+      "twitter": "https://twitter.com",
+      "email": "muskan@skywebitsolution.com",
+      "bio": "UI/UX Developer at SkyWeb. Shaping human-centered design systems, responsive web interfaces, and modern aesthetic frontend experiences for enterprise and digital solutions.",
+      "focus": [
+        "UI/UX Development",
+        "Design Systems",
+        "Interactive Prototyping",
+        "Frontend Architecture"
+      ]
+    },
+    {
+      "id": "uday-kumar-sangisetti",
+      "name": "Uday Kumar Sangisetti",
+      "role": "Client Management & Tech Consultant",
+      "location": "Hyderabad, India",
+      "image": "/assets/uday-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "uday.sangisetti@skywebitsolutions.com",
+      "bio": "Overseeing client relationship management, technical consulting, and strategic solution delivery across domestic and regional enterprise projects.",
+      "focus": [
+        "Client Management",
+        "Technical Consulting",
+        "Enterprise Solutions",
+        "Client Success & SLA"
+      ]
+    },
+    {
+      "id": "ian-tapiwa-chenjerai",
+      "name": "Ian Tapiwa Chenjerai",
+      "role": "Foreign Client Management & International Project Head",
+      "location": "Cape Town, South Africa",
+      "image": "/assets/ian-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/ian-chenjerai-a9b9a9384/",
+      "twitter": "https://twitter.com",
+      "email": "IanTapiwaChenjerai@skywebinternational.com",
+      "bio": "Heading SkyWeb's foreign client engagements and international project delivery, managing cross-border client accounts and global technology delivery teams across international markets.",
+      "focus": [
+        "Foreign Client Management",
+        "International Project Delivery",
+        "Cross-Border Partnerships",
+        "Global Account Strategy"
+      ]
+    }
+  ],
+  "market": [
+    {
+      "id": "ian-tapiwa-chenjerai",
+      "name": "Ian Tapiwa Chenjerai",
+      "role": "Foreign Client Management & International Project Head",
+      "location": "Cape Town, South Africa",
+      "image": "/assets/ian-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/ian-chenjerai-a9b9a9384/",
+      "twitter": "https://twitter.com",
+      "email": "IanTapiwaChenjerai@skywebinternational.com",
+      "bio": "Heading SkyWeb's foreign client engagements and international project delivery, managing cross-border client accounts and global technology delivery teams across international markets.",
+      "focus": [
+        "Foreign Client Management",
+        "International Project Delivery",
+        "Cross-Border Partnerships",
+        "Global Account Strategy"
+      ]
+    },
+    {
+      "id": "uday-kumar-sangisetti",
+      "name": "Uday Kumar Sangisetti",
+      "role": "Client Management & Tech Consultant",
+      "location": "Hyderabad, India",
+      "image": "/assets/uday-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "uday.sangisetti@skywebitsolutions.com",
+      "bio": "Overseeing client relationship management, technical consulting, and strategic solution delivery across domestic and regional enterprise projects.",
+      "focus": [
+        "Client Management",
+        "Technical Consulting",
+        "Enterprise Solutions",
+        "Client Success & SLA"
+      ]
+    },
+    {
+      "id": "mohammed-rabbani-pasha",
+      "name": "Mohammed Rabbani Pasha",
+      "role": "Founder & Director",
+      "location": "Hyderabad, India",
+      "image": "/assets/rabbani-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/mohammed-rabbani-pasha-89b1b4419/",
+      "twitter": "https://twitter.com",
+      "email": "rabbani@skywebitsoltions.com",
+      "bio": "Founder & Director of SkyWeb IT Solutions. Leading company vision, core architectural engineering, and enterprise AI transformation globally. Recognized as an industry jury member at premier engineering hackathons across India.",
+      "focus": [
+        "Enterprise AI Architecture",
+        "Global Corporate Strategy",
+        "Engineering Governance",
+        "Strategic Client Alliances"
+      ]
+    },
+    {
+      "id": "arpan-varma",
+      "name": "Arpan Varma",
+      "role": "COO & AI Engineer",
+      "location": "Hyderabad, India",
+      "image": "/assets/arpan-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "arpan.varma@skywebitsolutions.com",
+      "bio": "Chief Operating Officer & AI Engineer at SkyWeb. Directing operational excellence, agile delivery frameworks, and building cutting-edge agentic AI workflows and machine learning systems.",
+      "focus": [
+        "Operational Strategy",
+        "AI & Machine Learning",
+        "Agentic Systems",
+        "Cross-Functional Execution"
+      ]
+    },
+    {
+      "id": "tudigonda-vamshi",
+      "name": "Tudigonda Vamshi",
+      "role": "Co-Founder",
+      "location": "Hyderabad, India",
+      "image": "/assets/vamshi-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/tudigondavamshi/",
+      "twitter": "https://twitter.com",
+      "email": "tudigondavamshi@skywebitsolutions.com",
+      "bio": "Co-Founder of SkyWeb IT Solutions. Directing technical operations, systems engineering, multi-cloud reliability, and high-velocity product delivery across enterprise platforms.",
+      "focus": [
+        "Technical Operations",
+        "Cloud Infrastructure SLA",
+        "System Resiliency",
+        "High-Velocity Engineering"
+      ]
+    },
+    {
+      "id": "nimmalapudi-vikhyath",
+      "name": "Nimmalapudi Vikhyath",
+      "role": "Chief Financial Officer (CFO)",
+      "location": "Hyderabad, India",
+      "image": "/assets/vikhyath-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/vikhyath-nimmlapudi-7baa0626b/",
+      "twitter": "https://twitter.com",
+      "email": "nimmalapudivikhyath@skywebitsolutions.com",
+      "bio": "Chief Financial Officer at SkyWeb. Guiding fiscal discipline, multi-market capital allocation, commercial expansion, and fiduciary governance across international technology ventures.",
+      "focus": [
+        "Capital Allocation & Treasury",
+        "Enterprise SLA Commitments",
+        "Corporate Compliance",
+        "Fiscal Governance"
+      ]
+    },
+    {
+      "id": "ch-kalyan",
+      "name": "CH Kalyan",
+      "role": "Backend Architecture & 3D Designer",
+      "location": "Hyderabad, India",
+      "image": "/assets/kalyan-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "kalyan@skywebitsolutions.com",
+      "bio": "Leading backend architecture, microservices infrastructure, and high-fidelity 3D modeling and immersive asset design at SkyWeb IT Solutions.",
+      "focus": [
+        "Backend Architecture",
+        "3D Design & Modeling",
+        "Microservices & APIs",
+        "System Performance"
+      ]
+    },
+    {
+      "id": "muskaan-fathima",
+      "name": "Muskaan Fathima",
+      "role": "UI/UX Developer",
+      "location": "Hyderabad, India",
+      "image": "/assets/muskaan-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/muskaan-fathima-630501357/",
+      "twitter": "https://twitter.com",
+      "email": "muskan@skywebitsolution.com",
+      "bio": "UI/UX Developer at SkyWeb. Shaping human-centered design systems, responsive web interfaces, and modern aesthetic frontend experiences for enterprise and digital solutions.",
+      "focus": [
+        "UI/UX Development",
+        "Design Systems",
+        "Interactive Prototyping",
+        "Frontend Architecture"
+      ]
+    }
+  ],
+  "functional": [
+    {
+      "id": "ch-kalyan",
+      "name": "CH Kalyan",
+      "role": "Backend Architecture & 3D Designer",
+      "location": "Hyderabad, India",
+      "image": "/assets/kalyan-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "kalyan@skywebitsolutions.com",
+      "bio": "Leading backend architecture, microservices infrastructure, and high-fidelity 3D modeling and immersive asset design at SkyWeb IT Solutions.",
+      "focus": [
+        "Backend Architecture",
+        "3D Design & Modeling",
+        "Microservices & APIs",
+        "System Performance"
+      ]
+    },
+    {
+      "id": "muskaan-fathima",
+      "name": "Muskaan Fathima",
+      "role": "UI/UX Developer",
+      "location": "Hyderabad, India",
+      "image": "/assets/muskaan-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/muskaan-fathima-630501357/",
+      "twitter": "https://twitter.com",
+      "email": "muskan@skywebitsolution.com",
+      "bio": "UI/UX Developer at SkyWeb. Shaping human-centered design systems, responsive web interfaces, and modern aesthetic frontend experiences for enterprise and digital solutions.",
+      "focus": [
+        "UI/UX Development",
+        "Design Systems",
+        "Interactive Prototyping",
+        "Frontend Architecture"
+      ]
+    },
+    {
+      "id": "tudigonda-vamshi",
+      "name": "Tudigonda Vamshi",
+      "role": "Co-Founder",
+      "location": "Hyderabad, India",
+      "image": "/assets/vamshi-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/tudigondavamshi/",
+      "twitter": "https://twitter.com",
+      "email": "tudigondavamshi@skywebitsolutions.com",
+      "bio": "Co-Founder of SkyWeb IT Solutions. Directing technical operations, systems engineering, multi-cloud reliability, and high-velocity product delivery across enterprise platforms.",
+      "focus": [
+        "Technical Operations",
+        "Cloud Infrastructure SLA",
+        "System Resiliency",
+        "High-Velocity Engineering"
+      ]
+    },
+    {
+      "id": "nimmalapudi-vikhyath",
+      "name": "Nimmalapudi Vikhyath",
+      "role": "Chief Financial Officer (CFO)",
+      "location": "Hyderabad, India",
+      "image": "/assets/vikhyath-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/vikhyath-nimmlapudi-7baa0626b/",
+      "twitter": "https://twitter.com",
+      "email": "nimmalapudivikhyath@skywebitsolutions.com",
+      "bio": "Chief Financial Officer at SkyWeb. Guiding fiscal discipline, multi-market capital allocation, commercial expansion, and fiduciary governance across international technology ventures.",
+      "focus": [
+        "Capital Allocation & Treasury",
+        "Enterprise SLA Commitments",
+        "Corporate Compliance",
+        "Fiscal Governance"
+      ]
+    },
+    {
+      "id": "arpan-varma",
+      "name": "Arpan Varma",
+      "role": "COO & AI Engineer",
+      "location": "Hyderabad, India",
+      "image": "/assets/arpan-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "arpan.varma@skywebitsolutions.com",
+      "bio": "Chief Operating Officer & AI Engineer at SkyWeb. Directing operational excellence, agile delivery frameworks, and building cutting-edge agentic AI workflows and machine learning systems.",
+      "focus": [
+        "Operational Strategy",
+        "AI & Machine Learning",
+        "Agentic Systems",
+        "Cross-Functional Execution"
+      ]
+    },
+    {
+      "id": "mohammed-rabbani-pasha",
+      "name": "Mohammed Rabbani Pasha",
+      "role": "Founder & Director",
+      "location": "Hyderabad, India",
+      "image": "/assets/rabbani-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/mohammed-rabbani-pasha-89b1b4419/",
+      "twitter": "https://twitter.com",
+      "email": "rabbani@skywebitsoltions.com",
+      "bio": "Founder & Director of SkyWeb IT Solutions. Leading company vision, core architectural engineering, and enterprise AI transformation globally. Recognized as an industry jury member at premier engineering hackathons across India.",
+      "focus": [
+        "Enterprise AI Architecture",
+        "Global Corporate Strategy",
+        "Engineering Governance",
+        "Strategic Client Alliances"
+      ]
+    },
+    {
+      "id": "uday-kumar-sangisetti",
+      "name": "Uday Kumar Sangisetti",
+      "role": "Client Management & Tech Consultant",
+      "location": "Hyderabad, India",
+      "image": "/assets/uday-portrait.jpg",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "uday.sangisetti@skywebitsolutions.com",
+      "bio": "Overseeing client relationship management, technical consulting, and strategic solution delivery across domestic and regional enterprise projects.",
+      "focus": [
+        "Client Management",
+        "Technical Consulting",
+        "Enterprise Solutions",
+        "Client Success & SLA"
+      ]
+    },
+    {
+      "id": "ian-tapiwa-chenjerai",
+      "name": "Ian Tapiwa Chenjerai",
+      "role": "Foreign Client Management & International Project Head",
+      "location": "Cape Town, South Africa",
+      "image": "/assets/ian-portrait.jpg",
+      "linkedin": "https://www.linkedin.com/in/ian-chenjerai-a9b9a9384/",
+      "twitter": "https://twitter.com",
+      "email": "IanTapiwaChenjerai@skywebinternational.com",
+      "bio": "Heading SkyWeb's foreign client engagements and international project delivery, managing cross-border client accounts and global technology delivery teams across international markets.",
+      "focus": [
+        "Foreign Client Management",
+        "International Project Delivery",
+        "Cross-Border Partnerships",
+        "Global Account Strategy"
+      ]
+    }
+  ]
+}

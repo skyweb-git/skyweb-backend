@@ -1,0 +1,122 @@
+[
+  {
+    "name": "MongoDB",
+    "category": "Databases",
+    "tag": "NoSQL Database",
+    "color": "#13AA52"
+  },
+  {
+    "name": "Express.js",
+    "category": "Backend",
+    "tag": "Web Framework",
+    "color": "#0f172a"
+  },
+  {
+    "name": "React",
+    "category": "Frontend",
+    "tag": "UI Library",
+    "color": "#61DAFB"
+  },
+  {
+    "name": "Node.js",
+    "category": "Backend",
+    "tag": "JavaScript Runtime",
+    "color": "#339933"
+  },
+  {
+    "name": "JavaScript",
+    "category": "Languages",
+    "tag": "ECMAScript Core",
+    "color": "#F7DF1E"
+  },
+  {
+    "name": "TypeScript",
+    "category": "Languages",
+    "tag": "Static Typing",
+    "color": "#3178C6"
+  },
+  {
+    "name": "React Native",
+    "category": "Frontend",
+    "tag": "Mobile Apps",
+    "color": "#004AAD"
+  },
+  {
+    "name": "Python",
+    "category": "Languages",
+    "tag": "Core Language",
+    "color": "#3776AB"
+  },
+  {
+    "name": "AI / ML",
+    "category": "AI & ML",
+    "tag": "Intelligent Systems",
+    "color": "#7C3AED"
+  },
+  {
+    "name": "FastAPI",
+    "category": "Backend",
+    "tag": "Async APIs",
+    "color": "#009688"
+  },
+  {
+    "name": "TensorFlow",
+    "category": "AI & ML",
+    "tag": "Deep Learning",
+    "color": "#FF6F00"
+  },
+  {
+    "name": "PyTorch",
+    "category": "AI & ML",
+    "tag": "Neural Networks",
+    "color": "#EE4C2C"
+  },
+  {
+    "name": "AWS",
+    "category": "Cloud & DevOps",
+    "tag": "Cloud Computing",
+    "color": "#FF9900"
+  },
+  {
+    "name": "Firebase",
+    "category": "Backend",
+    "tag": "Backend as a Service",
+    "color": "#FFA000"
+  },
+  {
+    "name": "Docker",
+    "category": "Cloud & DevOps",
+    "tag": "Containers",
+    "color": "#2496ED"
+  },
+  {
+    "name": "Nginx",
+    "category": "Cloud & DevOps",
+    "tag": "Reverse Proxy",
+    "color": "#009639"
+  },
+  {
+    "name": "Vercel",
+    "category": "Cloud & DevOps",
+    "tag": "Edge Deployments",
+    "color": "#000000"
+  },
+  {
+    "name": "DigitalOcean",
+    "category": "Cloud & DevOps",
+    "tag": "Cloud Infrastructure",
+    "color": "#0080FF"
+  },
+  {
+    "name": "Cloud Infrastructure",
+    "category": "Cloud & DevOps",
+    "tag": "Scalable Systems",
+    "color": "#004AAD"
+  },
+  {
+    "name": "APIs",
+    "category": "Backend",
+    "tag": "REST & GraphQL",
+    "color": "#0284C7"
+  }
+]

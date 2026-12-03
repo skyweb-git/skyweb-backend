@@ -1,0 +1,68 @@
+[
+  {
+    "number": "01",
+    "title": "Technology Infrastructure",
+    "desc": "Reliable systems to run and scale digitally.",
+    "image": "/assets/capabilities/tech-infra.jpg",
+    "href": "/capabilities/cloud-infrastructure",
+    "highlights": [
+      "Cloud Hosting",
+      "Disaster Recovery"
+    ]
+  },
+  {
+    "number": "02",
+    "title": "Software Engineering",
+    "desc": "Custom software for real business needs.",
+    "image": "/assets/capabilities/software-eng.jpg",
+    "href": "/capabilities/application-services",
+    "highlights": [
+      "Web Apps",
+      "APIs"
+    ]
+  },
+  {
+    "number": "03",
+    "title": "AI & Automation",
+    "desc": "AI that cuts repetitive work.",
+    "image": "/assets/capabilities/ai-automation.jpg",
+    "href": "/capabilities/artificial-intelligence",
+    "highlights": [
+      "NLP",
+      "Automation"
+    ]
+  },
+  {
+    "number": "04",
+    "title": "Cloud Solutions",
+    "desc": "Deploy, host, and scale with confidence.",
+    "image": "/assets/capabilities/cloud-solutions.jpg",
+    "href": "/capabilities/cloud-infrastructure",
+    "highlights": [
+      "CI/CD",
+      "Containers"
+    ]
+  },
+  {
+    "number": "05",
+    "title": "Digital Products",
+    "desc": "Web and mobile products people use.",
+    "image": "/assets/capabilities/digital-products.jpg",
+    "href": "/capabilities/products-platforms",
+    "highlights": [
+      "Mobile",
+      "Web"
+    ]
+  },
+  {
+    "number": "06",
+    "title": "Technology Support",
+    "desc": "Ongoing care, updates, and tuning.",
+    "image": "/assets/capabilities/tech-support.jpg",
+    "href": "/capabilities/business-technology",
+    "highlights": [
+      "Monitoring",
+      "Patching"
+    ]
+  }
+]

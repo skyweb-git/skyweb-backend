@@ -1,0 +1,90 @@
+[
+  {
+    "id": "mohammed-rabbani",
+    "name": "Mohammed Rabbani Pasha",
+    "role": "Founder & Director",
+    "location": "Hyderabad, India",
+    "image": "/assets/rabbani-portrait.jpg",
+    "bio": "Founder & Director of SkyWeb IT Solutions. Leading company vision, core architectural engineering, and enterprise AI transformation globally.",
+    "linkedin": "https://www.linkedin.com/in/mohammed-rabbani-pasha-89b1b4419/",
+    "email": "rabbani@skywebitsoltions.com",
+    "badge": "Founder & Director"
+  },
+  {
+    "id": "tudigonda-vamshi",
+    "name": "Tudigonda Vamshi",
+    "role": "Co-Founder",
+    "location": "Hyderabad, India",
+    "image": "/assets/vamshi-portrait.jpg",
+    "bio": "Co-Founder of SkyWeb IT Solutions. Directing technical operations, systems engineering, multi-cloud reliability, and high-velocity product delivery across enterprise platforms.",
+    "linkedin": "https://www.linkedin.com/in/tudigondavamshi/",
+    "email": "tudigondavamshi@skywebitsolutions.com",
+    "badge": "Co-Founder"
+  },
+  {
+    "id": "vikhyath-nimmalapudi",
+    "name": "Nimmalapudi Vikhyath",
+    "role": "Chief Financial Officer (CFO)",
+    "location": "Hyderabad, India",
+    "image": "/assets/vikhyath-portrait.jpg",
+    "bio": "Chief Financial Officer at SkyWeb. Guiding fiscal discipline, multi-market capital allocation, commercial expansion, and fiduciary governance.",
+    "linkedin": "https://www.linkedin.com/in/vikhyath-nimmlapudi-7baa0626b/",
+    "email": "nimmalapudivikhyath@skywebitsolutions.com",
+    "badge": "CFO"
+  },
+  {
+    "id": "arpan-varma",
+    "name": "Arpan Varma",
+    "role": "COO & AI Engineer",
+    "location": "Hyderabad, India",
+    "image": "/assets/arpan-portrait.jpg",
+    "bio": "Chief Operating Officer & AI Engineer at SkyWeb. Directing operational excellence, agile delivery frameworks, and building cutting-edge agentic AI workflows.",
+    "linkedin": "https://linkedin.com",
+    "email": "arpan.varma@skywebitsolutions.com",
+    "badge": "COO & AI"
+  },
+  {
+    "id": "ch-kalyan",
+    "name": "CH Kalyan",
+    "role": "Backend Architecture & 3D Designer",
+    "location": "Hyderabad, India",
+    "image": "/assets/kalyan-portrait.jpg",
+    "bio": "Leading backend architecture, microservices infrastructure, and high-fidelity 3D modeling and immersive asset design at SkyWeb IT Solutions.",
+    "linkedin": "https://linkedin.com",
+    "email": "kalyan@skywebitsolutions.com",
+    "badge": "Backend & 3D"
+  },
+  {
+    "id": "muskaan-fathima",
+    "name": "Muskaan Fathima",
+    "role": "UI/UX Developer",
+    "location": "Hyderabad, India",
+    "image": "/assets/muskaan-portrait.jpg",
+    "bio": "UI/UX Developer at SkyWeb. Shaping human-centered design systems, responsive web interfaces, and modern aesthetic frontend experiences.",
+    "linkedin": "https://www.linkedin.com/in/muskaan-fathima-630501357/",
+    "email": "muskan@skywebitsolution.com",
+    "badge": "UI/UX Developer"
+  },
+  {
+    "id": "uday-kumar-sangisetti",
+    "name": "Uday Kumar Sangisetti",
+    "role": "Client Management & Tech Consultant",
+    "location": "Hyderabad, India",
+    "image": "/assets/uday-portrait.jpg",
+    "bio": "Overseeing client relationship management, technical consulting, and strategic solution delivery across domestic and regional enterprise projects.",
+    "linkedin": "https://linkedin.com",
+    "email": "uday.sangisetti@skywebitsolutions.com",
+    "badge": "Client Management"
+  },
+  {
+    "id": "ian-chenjerai",
+    "name": "Ian Tapiwa Chenjerai",
+    "role": "Foreign Client Management & International Project Head",
+    "location": "Cape Town, South Africa",
+    "image": "/assets/ian-portrait.jpg",
+    "bio": "Heading SkyWeb's foreign client engagements and international project delivery, managing cross-border client accounts and global technology delivery teams.",
+    "linkedin": "https://www.linkedin.com/in/ian-chenjerai-a9b9a9384/",
+    "email": "IanTapiwaChenjerai@skywebinternational.com",
+    "badge": "International Head"
+  }
+]

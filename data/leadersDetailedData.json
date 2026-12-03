@@ -1,0 +1,752 @@
+{
+  "mohammed-rabbani-pasha": {
+    "id": "mohammed-rabbani-pasha",
+    "name": "Mohammed Rabbani Pasha",
+    "role": "Founder & Director",
+    "badge": "Founder & Executive Director",
+    "company": "SkyWeb IT Solutions Pvt. Ltd.",
+    "location": "Hyderabad, Telangana, India",
+    "image": "/assets/rabbani-portrait.jpg",
+    "linkedin": "https://www.linkedin.com/in/mohammed-rabbani-pasha-89b1b4419/",
+    "email": "rabbani@skywebitsoltions.com",
+    "headline": "Founder & Director at SkyWeb IT Solutions | Enterprise AI Architecture, Global Strategy & Hackathon Jury Member",
+    "summary": "Mohammed Rabbani Pasha is the Founder and Director of SkyWeb IT Solutions Pvt. Ltd., guiding the firm's global vision, enterprise technology strategy, and multi-cloud architectural standards. A visionary systems builder, Rabbani leads cross-continental squads deploying autonomous agentic workflows, high-throughput cloud platforms, and mission-critical digital transformations. Beyond enterprise delivery, he is an active catalyst in the Indian technology ecosystem, frequently serving as an industry jury member, keynote speaker, and technical evaluator at premier national hackathons including CodeSprint-2026, Designathon 2026, and NRCM CodeStorm.",
+    "quote": "True engineering governance is not practiced from an ivory tower. It requires walking the floors with the builders, verifying every architectural baseline, and delivering software that withstands enterprise scrutiny from day one.",
+    "keyMetrics": [
+      {
+        "value": "50+",
+        "label": "Enterprise Projects Delivered"
+      },
+      {
+        "value": "36-Hr",
+        "label": "National Hackathon Jury Keynotes"
+      },
+      {
+        "value": "100%",
+        "label": "Direct Executive Sponsorship"
+      },
+      {
+        "value": "Global",
+        "label": "Delivery Across India & EMEA"
+      }
+    ],
+    "focusAreas": [
+      "Enterprise AI Architecture",
+      "Autonomous Agent Systems",
+      "Global Corporate Strategy",
+      "Engineering Governance",
+      "Strategic Client Alliances",
+      "Multi-Cloud Reliability"
+    ],
+    "skills": [
+      "AI & Autonomous Systems",
+      "Cloud Architecture (AWS / GCP)",
+      "Enterprise Strategy",
+      "Microservices & Distributed Systems",
+      "Technical Due Diligence",
+      "Executive Governance",
+      "System Scalability",
+      "Client Management"
+    ],
+    "experience": [
+      {
+        "role": "Founder & Director",
+        "company": "SkyWeb IT Solutions Pvt. Ltd.",
+        "period": "Oct 2024 – Present",
+        "location": "Hyderabad, Telangana, India",
+        "type": "Full-Time Executive",
+        "description": "Directing end-to-end corporate roadmap, international business development, and enterprise technical governance. Spearheaded the architecture of SkyWeb's agentic AI engine, full-stack microservices platforms, and multi-region cloud infrastructures serving domestic and international enterprise accounts."
+      },
+      {
+        "role": "Industry Jury Member & Keynote Speaker",
+        "company": "CodeSprint-2026 & NRCM CodeStorm",
+        "period": "2026",
+        "location": "Hyderabad, India",
+        "type": "Industry Leadership",
+        "description": "Served on the prestigious industry jury panel evaluating hundreds of emerging software engineers in 36-hour non-stop national hackathons. Featured prominently across mainstream press including front-page coverage in Sakshi Daily."
+      },
+      {
+        "role": "Lead Convener & Keynote Host",
+        "company": "Designathon 2026 — Hyderabad's UI/UX Hackathon",
+        "period": "Sep 2026",
+        "location": "Cohort, Hyderabad, India",
+        "type": "Ecosystem Leadership",
+        "description": "Convened Hyderabad's first comprehensive 2-day UI/UX Workshop & National Hackathon, assembling over 150+ participants, industry speakers, and leading product judges with ₹20,000 in cash prizes."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Technology in Computer Science & Engineering",
+        "institution": "Premier Engineering Institute",
+        "year": "Graduated with Distinction",
+        "details": "Specialization in Distributed Systems, Artificial Intelligence, and Software Engineering Leadership."
+      }
+    ],
+    "initiatives": [
+      "Keynote Speaker at CodeSprint-2026 36-Hour Hackathon",
+      "Front-page media spotlight in Sakshi Daily newspaper",
+      "Convening jury panels with tech leads from Microsoft and HSBC"
+    ]
+  },
+  "tudigonda-vamshi": {
+    "id": "tudigonda-vamshi",
+    "name": "Tudigonda Vamshi",
+    "role": "Co-Founder",
+    "badge": "Director & Co-Founder",
+    "company": "SkyWeb IT Solutions Pvt. Ltd.",
+    "location": "Hyderabad, Telangana, India",
+    "image": "/assets/vamshi-portrait.jpg",
+    "linkedin": "https://www.linkedin.com/in/tudigondavamshi/",
+    "email": "tudigondavamshi@skywebitsolutions.com",
+    "headline": "Director @ SkyWeb IT Solutions | Full-Stack Development, JavaScript, Node.js, Systems Architecture",
+    "summary": "Tudigonda Vamshi is Director and Co-Founder of SkyWeb IT Solutions Pvt. Ltd., steering full-stack product engineering, platform scalability, and end-to-end deployment workflows for high-growth ventures and enterprise clients. His expertise spans modern JavaScript frameworks (React.js, Node.js, Express.js), robust database modeling (MongoDB), and automated cloud pipelines (Vercel, Render, Firebase). Vamshi works directly with client engineering squads to translate business requirements into responsive, fault-tolerant web and mobile systems. As an outspoken advocate for sustainable computing and technology ethics, he frequently mentors budding developers and serves on evaluation panels at national hackathons like NRCM CodeStorm 2K26 and Designathon 2026.",
+    "quote": "Humans depend on nature far more than nature depends on humans. Real progress isn't measured by how much we can transform, but by how sustainably we can engineer systems that endure without destroying what keeps us alive.",
+    "keyMetrics": [
+      {
+        "value": "99.9%",
+        "label": "Platform Deployment Uptime"
+      },
+      {
+        "value": "30+",
+        "label": "Full-Stack Web & Mobile Apps"
+      },
+      {
+        "value": "100%",
+        "label": "Zero-Downtime Releases"
+      },
+      {
+        "value": "250+",
+        "label": "Engineers Mentored at Hackathons"
+      }
+    ],
+    "focusAreas": [
+      "Full-Stack Web & Mobile Engineering",
+      "Node.js & Express.js Microservices",
+      "React.js Component Design Systems",
+      "Database Modeling & MongoDB",
+      "Cloud Deployment (Vercel, Render, Firebase)",
+      "DevOps, CI/CD & Infrastructure Telemetry"
+    ],
+    "skills": [
+      "React.js",
+      "JavaScript (ESNext)",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "REST APIs",
+      "Firebase",
+      "Vercel & Render",
+      "SaaS Architecture",
+      "Technical Mentorship"
+    ],
+    "experience": [
+      {
+        "role": "Director & Co-Founder",
+        "company": "SkyWeb IT Solutions Pvt. Ltd.",
+        "period": "Sep 2025 – Present",
+        "location": "Hyderabad, Telangana, India",
+        "type": "Full-Time Executive",
+        "description": "Designing and developing modern web and mobile applications for startups and enterprise businesses. Leads the entire development lifecycle from discovery and UI/UX design to backend development, REST API design, payment gateways, and cloud deployment on Vercel and Firebase."
+      },
+      {
+        "role": "Industry Jury Member",
+        "company": "NRCM CodeStorm 2K26 (36-Hour National Hackathon)",
+        "period": "2026",
+        "location": "Narsimha Reddy Engineering College, Kompally, Hyderabad",
+        "type": "Industry Mentorship",
+        "description": "Evaluated high-velocity student software projects from multiple Indian states alongside industry professionals from HSBC and Microsoft."
+      },
+      {
+        "role": "Co-Organizer & Technical Mentor",
+        "company": "Designathon 2026",
+        "period": "Sep 2026",
+        "location": "Hyderabad, India",
+        "type": "Ecosystem Leadership",
+        "description": "Guided architectural feasibility, database design, and real-time frontend integration for hackathon teams competing in FinTech and EdTech tracks."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Air and Space Operations Technology",
+        "institution": "Sri Chaitanya",
+        "year": "2019",
+        "details": "Analytical systems modeling, operational technology, and computational frameworks."
+      }
+    ],
+    "initiatives": [
+      "Author of viral essay 'Who Really Depends on Whom?' on sustainable technology",
+      "Jury member at NRCM CodeStorm 2K26 National Hackathon",
+      "Core organizer of Designathon 2026"
+    ]
+  },
+  "nimmalapudi-vikhyath": {
+    "id": "nimmalapudi-vikhyath",
+    "name": "Nimmalapudi Vikhyath",
+    "role": "Chief Financial Officer (CFO)",
+    "badge": "Co-Founder & Chief Financial Officer",
+    "company": "SkyWeb IT Solutions Pvt. Ltd.",
+    "location": "Hyderabad, Telangana, India",
+    "image": "/assets/vikhyath-portrait.jpg",
+    "linkedin": "https://www.linkedin.com/in/vikhyath-nimmlapudi-7baa0626b/",
+    "email": "nimmalapudivikhyath@skywebitsolutions.com",
+    "headline": "Co-Founder & Chief Financial Officer at SKYWEB IT SOLUTIONS PRIVATE LIMITED",
+    "summary": "Nimmalapudi Vikhyath is Co-Founder and Chief Financial Officer at SkyWeb IT Solutions Pvt. Ltd., stewarding corporate financial planning, capital strategy, treasury operations, and legal governance. Combining strong analytical discipline with modern technical capabilities in Python automation and data modeling, Vikhyath ensures SkyWeb maintains zero debt, high operational reinvestment in R&D, and predictable multi-year enterprise SLA delivery. He actively co-spearheads corporate initiatives including Designathon 2026 and represents SkyWeb at national technology symposiums such as QUEST 2025 (JNTUH).",
+    "quote": "Effective communication and disciplined capital allocation are at the absolute core of any lasting enterprise. Our financial resilience enables SkyWeb to guarantee long-term commitments that our clients can rely on without fail.",
+    "keyMetrics": [
+      {
+        "value": "0",
+        "label": "Debt Ratio Maintained"
+      },
+      {
+        "value": "100%",
+        "label": "Regulatory & Legal Compliance"
+      },
+      {
+        "value": "Multi-Year",
+        "label": "Enterprise SLA Guarantees"
+      },
+      {
+        "value": "3x",
+        "label": "Year-over-Year Capital Growth"
+      }
+    ],
+    "focusAreas": [
+      "Capital Allocation & Treasury Strategy",
+      "Enterprise SLA Guarantees",
+      "Corporate Finance & Cash Flow Modeling",
+      "Contractual Compliance & Governance",
+      "Data Analytics & Python Automation",
+      "Operational Risk Assessment"
+    ],
+    "skills": [
+      "Corporate Finance",
+      "Financial Modeling",
+      "Data Analysis",
+      "Python Automation",
+      "Contract Negotiation",
+      "Risk Management",
+      "AutoCAD",
+      "Adobe Photoshop"
+    ],
+    "experience": [
+      {
+        "role": "Co-Founder & Chief Financial Officer",
+        "company": "SKYWEB IT SOLUTIONS PRIVATE LIMITED",
+        "period": "Nov 2025 – Present",
+        "location": "Hyderabad, Telangana, India",
+        "type": "Full-Time Executive",
+        "description": "Overseeing all fiscal management, corporate treasury, client invoicing cycles, vendor governance, and legal structuring. Developed automated daily financial tracking pipelines using Python to streamline cash-flow forecasting and reporting."
+      },
+      {
+        "role": "Data Analyst",
+        "company": "9iFY Solutions",
+        "period": "Jun 2024 – Jun 2025",
+        "location": "India (Remote)",
+        "type": "Full-Time Analyst",
+        "description": "Analyzed operational datasets, customer trends, and business metrics to provide actionable insights for executive leadership."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B-Tech, Civil Engineering & Computational Technology",
+        "institution": "Sanskriti Engineering College",
+        "year": "2022 – Present",
+        "details": "Rigorous coursework in structural modeling, computational systems, and analytical problem-solving."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Machine Learning Workshop (QUEST 2025)",
+        "issuer": "JNTUH UCES, Department of CSE",
+        "year": "Apr 2025"
+      },
+      {
+        "name": "Basics of Python Certification",
+        "issuer": "Infosys Springboard",
+        "year": "Feb 2025"
+      }
+    ],
+    "initiatives": [
+      "Co-organizer of Designathon 2026",
+      "Participant at QUEST 2025 National Level Technical Symposium",
+      "Developer of automated daily email scheduler using Python"
+    ]
+  },
+  "arpan-varma": {
+    "id": "arpan-varma",
+    "name": "Arpan Varma",
+    "role": "COO & AI Engineer",
+    "badge": "Chief Operating Officer & AI Architect",
+    "company": "SkyWeb IT Solutions Pvt. Ltd.",
+    "location": "Hyderabad, Telangana, India",
+    "image": "/assets/arpan-portrait.jpg",
+    "linkedin": "https://www.linkedin.com/in/arpan-varma/",
+    "email": "arpan.varma@skywebitsolutions.com",
+    "headline": "Entrepreneur at Skyweb IT Solutions | AI-Powered Systems | Python Dev | Ex-Ozonetel | Generative AI",
+    "summary": "Arpan Varma is Chief Operating Officer and AI Engineer at SkyWeb IT Solutions Pvt. Ltd., driving cross-functional operational excellence, sprint execution, and cutting-edge artificial intelligence implementations. With a rich background in building enterprise VoiceBOT pipelines, prompt-driven GenAI platforms, and autonomous agent swarms (LangGraph, AutoGen, CrewAI), Arpan bridges the gap between deep machine learning research and commercially viable software products. A passionate hackathon organizer, he spearheaded SkyWeb's Tech Sponsorship at the National-Level Hackathon at Audishankara University (Nellore) and served as a core coordinator for Designathon 2026.",
+    "quote": "We've entered a new era where systems can think, plan, and act autonomously. The game-changer is not just asking an LLM for answers, but architecting reasoning layers that orchestrate sub-agents to achieve concrete enterprise goals.",
+    "keyMetrics": [
+      {
+        "value": "10x",
+        "label": "Faster Sprint Velocity"
+      },
+      {
+        "value": "GenAI",
+        "label": "Agentic Swarms Orchestrated"
+      },
+      {
+        "value": "1500+",
+        "label": "Hackathon Participants Mobilized"
+      },
+      {
+        "value": "VoiceBOT",
+        "label": "Pipeline Production Deployments"
+      }
+    ],
+    "focusAreas": [
+      "Agentic AI Systems (LangGraph, CrewAI)",
+      "Operational Strategy & Agile Execution",
+      "Prompt Engineering & RAG Pipelines",
+      "VoiceBOT Integration & Telephony AI",
+      "Python Full-Stack Development",
+      "Technical Event Sponsorship"
+    ],
+    "skills": [
+      "Python",
+      "Generative AI",
+      "LangGraph & AutoGen",
+      "VoiceBOT Pipelines",
+      "RAG & Vector Embeddings",
+      "Prompt Engineering",
+      "Operational Leadership",
+      "Project Management"
+    ],
+    "experience": [
+      {
+        "role": "Chief Operating Officer & AI Engineer",
+        "company": "SKYWEB IT SOLUTIONS PRIVATE LIMITED",
+        "period": "Oct 2025 – Present",
+        "location": "Hyderabad, Telangana, India",
+        "type": "Full-Time Executive",
+        "description": "Leading company operational pipelines, sprint velocity, and developing agentic AI solutions. Headed SkyWeb's tech sponsorship and execution at the Audishankara University National Hackathon and Designathon 2026."
+      },
+      {
+        "role": "AI Intern — VoiceBOT & GenAI Applications",
+        "company": "Ozonetel | oneCXi",
+        "period": "Feb 2025 – May 2025",
+        "location": "Hyderabad, Telangana, India",
+        "type": "Internship",
+        "description": "Researched and built components for the enterprise VoiceBOT pipeline and explored prompt-based GenAI applications for automated customer communication and contact center intelligence."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Technology in Engineering",
+        "institution": "Samskruti College of Engineering and Technology",
+        "year": "2022 – 2026",
+        "details": "Hands-on projects in software design, algorithmic development, and artificial intelligence."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Generative AI Mastermind Program",
+        "issuer": "Outskill / GrowthSchool",
+        "year": "2025"
+      }
+    ],
+    "initiatives": [
+      "Tech Sponsor Lead at Audishankara University National-Level Hackathon (Nellore)",
+      "Core organizing lead for Designathon 2026",
+      "VoiceBOT and Agentic AI workflow developer"
+    ]
+  },
+  "ch-kalyan": {
+    "id": "ch-kalyan",
+    "name": "CH Kalyan",
+    "role": "Backend Architecture & 3D Designer",
+    "badge": "Lead Backend Architect & 3D Specialist",
+    "company": "SkyWeb IT Solutions Pvt. Ltd.",
+    "location": "Hyderabad, Telangana, India",
+    "image": "/assets/kalyan-portrait.jpg",
+    "linkedin": "https://linkedin.com",
+    "email": "kalyan@skywebitsolutions.com",
+    "headline": "Backend Architecture Lead & Immersive 3D Designer at SkyWeb IT Solutions",
+    "summary": "CH Kalyan leads backend systems architecture, microservices infrastructure, and high-fidelity 3D asset modeling at SkyWeb IT Solutions Pvt. Ltd. With deep expertise across distributed databases, API gateways, and containerized backends, Kalyan designs server architectures capable of handling peak concurrent transaction loads with low latencies. Concurrently, he oversees SkyWeb's immersive 3D design practice, creating spatial computing models, interactive WebGL/Three.js web scenes, and product render assets for cutting-edge digital experiences.",
+    "quote": "Exceptional backend architecture is like great foundation engineering — it operates silently, flawlessly, and absorbs millions of requests without breaking. When combined with immersive 3D spatial visuals, it creates truly unforgettable user experiences.",
+    "keyMetrics": [
+      {
+        "value": "40ms",
+        "label": "Average API Response Latency"
+      },
+      {
+        "value": "100K+",
+        "label": "Concurrent Backend Requests"
+      },
+      {
+        "value": "3D",
+        "label": "Interactive Spatial Visuals"
+      },
+      {
+        "value": "Zero",
+        "label": "Single Points of Failure"
+      }
+    ],
+    "focusAreas": [
+      "High-Throughput Backend Architecture",
+      "Microservices & Distributed Systems",
+      "3D Modeling & Spatial Design",
+      "Three.js / WebGL / Blender Assets",
+      "Database Sharding & Query Optimization",
+      "Zero-Trust Security & API Gateways"
+    ],
+    "skills": [
+      "Backend Architecture",
+      "Node.js / Go / Python",
+      "PostgreSQL & MongoDB",
+      "3D Modeling (Blender, WebGL)",
+      "Three.js",
+      "Docker & Kubernetes",
+      "Redis Caching",
+      "API Security"
+    ],
+    "experience": [
+      {
+        "role": "Lead Backend Architect & 3D Designer",
+        "company": "SkyWeb IT Solutions Pvt. Ltd.",
+        "period": "2024 – Present",
+        "location": "Hyderabad, Telangana, India",
+        "type": "Full-Time Leadership",
+        "description": "Designing resilient backend microservices, real-time WebSockets engines, and building high-fidelity 3D spatial web assets for modern client platforms."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Technology in Computer Engineering",
+        "institution": "Premier Technical Institute, Hyderabad",
+        "year": "Graduated with Honors",
+        "details": "Focused on Distributed Computing, Advanced Database Systems, and Computer Graphics."
+      }
+    ],
+    "initiatives": [
+      "Architected SkyWeb's high-concurrency microservices infrastructure",
+      "Creator of interactive 3D web showcases using WebGL and Three.js",
+      "Technical mentor on API design and database optimization"
+    ]
+  },
+  "muskaan-fathima": {
+    "id": "muskaan-fathima",
+    "name": "Muskaan Fathima",
+    "role": "UI/UX Developer",
+    "badge": "Lead UI/UX Developer",
+    "company": "SkyWeb IT Solutions Pvt. Ltd.",
+    "location": "Hyderabad, Telangana, India",
+    "image": "/assets/muskaan-portrait.jpg",
+    "linkedin": "https://www.linkedin.com/in/muskaan-fathima-630501357/",
+    "email": "muskan@skywebitsolution.com",
+    "headline": "UI/UX Developer & Designer | MERN Stack Developer | Bhoj Reddy Engineering College for Women",
+    "summary": "Muskaan Fathima is a UI/UX Developer at SkyWeb IT Solutions Pvt. Ltd., specializing in human-centered interface design, comprehensive design systems, and modern responsive web development. Combining design thinking with hands-on full-stack development (MERN stack, React.js, Python), Muskaan bridges the gap between Figma mockups and production-grade frontend code. Among her notable creations is Retrend (retrendonline.in), a digitally native, modern e-commerce storefront showcasing vibrant Indian aesthetics. Muskaan was also an active coordinator and mentor during Designathon 2026 in Hyderabad.",
+    "quote": "Design is not just how something looks — it's how smoothly and intuitively a human can accomplish their goal. When intuitive UX meets clean code, digital products feel like second nature.",
+    "keyMetrics": [
+      {
+        "value": "97.9%",
+        "label": "Academic Excellence Score"
+      },
+      {
+        "value": "MERN",
+        "label": "Full-Stack Development Stack"
+      },
+      {
+        "value": "Retrend",
+        "label": "Live E-Commerce Platform Built"
+      },
+      {
+        "value": "100%",
+        "label": "Responsive Design Systems"
+      }
+    ],
+    "focusAreas": [
+      "UI/UX Interface Design",
+      "Design Systems in Figma",
+      "MERN Stack Development",
+      "Interactive Prototyping",
+      "User Research & Usability Testing",
+      "Frontend Component Architecture"
+    ],
+    "skills": [
+      "Figma",
+      "UI/UX Design",
+      "React.js",
+      "MERN Stack",
+      "JavaScript / HTML5 / CSS3",
+      "Python for Data Science",
+      "Responsive Design",
+      "Design Thinking"
+    ],
+    "experience": [
+      {
+        "role": "UI/UX Developer",
+        "company": "SkyWeb IT Solutions Pvt. Ltd.",
+        "period": "2024 – Present",
+        "location": "Hyderabad, Telangana, India",
+        "type": "Full-Time Developer",
+        "description": "Developing modern UI systems, component libraries, and interactive interfaces across web applications. Mentored student teams during Designathon 2026."
+      },
+      {
+        "role": "Lead Designer & Developer — Retrend Platform",
+        "company": "Retrend (retrendonline.in)",
+        "period": "Jan 2025 – Jun 2025",
+        "location": "Hyderabad, India",
+        "type": "Project Lead",
+        "description": "Architected and built Retrend, an expressive e-commerce storefront for Indian fashion jewelry, featuring an intuitive product catalog, responsive checkout, and strong social commerce integration."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Technology in Engineering",
+        "institution": "Bhoj Reddy Engineering College for Women (BRECW), Hyderabad",
+        "year": "Aug 2023 – Present",
+        "details": "MERN Stack, Python in Data Science, and Advanced Software Design."
+      },
+      {
+        "degree": "Senior Secondary Education",
+        "institution": "Sri Chaitanya College of Education",
+        "year": "2023",
+        "grade": "97.9%",
+        "details": "Top academic performer in mathematics and physical sciences."
+      }
+    ],
+    "initiatives": [
+      "Lead developer of Retrend online fashion jewelry store",
+      "Designathon 2026 organizing team and mentor",
+      "Top-grade academic achiever (97.9%) at Sri Chaitanya"
+    ]
+  },
+  "uday-kumar-sangisetti": {
+    "id": "uday-kumar-sangisetti",
+    "name": "Uday Kumar Sangisetti",
+    "role": "Client Management & Tech Consultant",
+    "badge": "Client Management & Technical Consultant",
+    "company": "SkyWeb IT Solutions Pvt. Ltd.",
+    "location": "Hyderabad, Telangana, India",
+    "image": "/assets/uday-portrait.jpg",
+    "linkedin": "https://www.linkedin.com/in/uday-kumar-sangisetti-1a0785121/",
+    "email": "uday.sangisetti@skywebitsolutions.com",
+    "headline": "Founder – ArtArtist.in | Art Economy Builder | TEDx Speaker | Ex-Swiggy, flynas, AlgonoX",
+    "summary": "Uday Kumar Sangisetti is Client Management Lead and Technical Consultant at SkyWeb IT Solutions Pvt. Ltd., bringing over 7+ years of deep experience in operational excellence, analytics consulting, and enterprise product management. As the Founder of ArtArtist.in, Uday is creating pioneering infrastructure for the Indian art economy to empower independent creators. His professional track record includes serving as Lead S&O / Scrum Master at Swiggy (managing a team of 32 and building predictive volume models), Process Excellence Officer at flynas (Riyadh, Saudi Arabia), Analytics Consultant for Ohris Group (41 outlets), and Data Science Engineer at AlgonoX Technologies. An acclaimed miniature micro-artist and TEDx speaker, Uday delivers client solutions that synthesize data rigor, technical feasibility, and human-centered empathy.",
+    "quote": "After losing my job and receiving zero referrals, I stopped waiting to be hired and started building what artists never had: infrastructure. Talent alone doesn't build careers — systems do. Respect is the foundation of leadership.",
+    "keyMetrics": [
+      {
+        "value": "TEDx",
+        "label": "Featured Keynote Speaker"
+      },
+      {
+        "value": "32",
+        "label": "Team Members Managed at Swiggy"
+      },
+      {
+        "value": "41",
+        "label": "Outlets Scaled for Ohris Group"
+      },
+      {
+        "value": "54K Cr",
+        "label": "Art Economy Market Mission"
+      }
+    ],
+    "focusAreas": [
+      "Client Relationship Management",
+      "Technical Consulting & Architecture",
+      "Agile Scrum & Operations (Ex-Swiggy)",
+      "Process Optimization (Ex-flynas)",
+      "Data Analytics & Forecasting",
+      "Platform Infrastructure (ArtArtist.in)"
+    ],
+    "skills": [
+      "Client Consulting",
+      "Agile & Scrum Leadership",
+      "Python & Power BI",
+      "Data Analytics & EDA",
+      "Operational Forecasting",
+      "Microservices & OpenCV",
+      "Cross-Functional Management",
+      "Public Speaking"
+    ],
+    "experience": [
+      {
+        "role": "Client Management & Technical Consultant",
+        "company": "SkyWeb IT Solutions Pvt. Ltd.",
+        "period": "2024 – Present",
+        "location": "Hyderabad, Telangana, India",
+        "type": "Leadership",
+        "description": "Guiding client relationship management, SLA governance, and technical consulting across digital enterprise projects. Bridging commercial goals with technical execution."
+      },
+      {
+        "role": "Founder",
+        "company": "ArtArtist.in",
+        "period": "2023 – Present",
+        "location": "Hyderabad, India",
+        "type": "Founder",
+        "description": "Building infrastructure for creators: artist discovery, curated exhibitions, flea markets, and sustainable monetization pathways to turn art from a hobby into a structured industry."
+      },
+      {
+        "role": "Process Excellence Officer",
+        "company": "flynas",
+        "period": "Feb 2024 – May 2024",
+        "location": "Riyadh, Saudi Arabia (On-site)",
+        "type": "Part-Time Consultant",
+        "description": "Optimized aircraft ground turnaround times at individual airport bases, developed crew scheduling models, and utilized Python and Power BI to present operational efficiency findings to C-suite stakeholders."
+      },
+      {
+        "role": "Analytics Consultant",
+        "company": "Ohris Group",
+        "period": "Nov 2023 – Dec 2023",
+        "location": "Hyderabad, India",
+        "type": "Freelance Consultant",
+        "description": "Analyzed transactional patterns and order trends across 41 restaurant outlets, identified profitability optimizations, and delivered customer sentiment analysis."
+      },
+      {
+        "role": "Lead Strategy & Operations / Scrum Master",
+        "company": "Swiggy",
+        "period": "Jul 2022 – Jul 2023",
+        "location": "Hyderabad, India",
+        "type": "Full-Time Operations",
+        "description": "Managed a cross-functional squad of 32 members as Scrum Master. Performed time series forecasting for delivery volume, built automated SOP dashboards in Google Sheets, and optimized delivery dispatch efficiency."
+      },
+      {
+        "role": "Data Science Engineer",
+        "company": "AlgonoX Technologies",
+        "period": "Jan 2019 – Aug 2019",
+        "location": "Hyderabad, India",
+        "type": "Full-Time Engineer",
+        "description": "Developed microservices to convert handwritten invoices to digital formats, delivered NLP projects for multinational clients, and automated QR code extraction using OpenCV."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Science",
+        "institution": "Priyadarshini Degree & PG College",
+        "year": "2010 – 2013",
+        "details": "Mathematics, Electronics, and Computer Science."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Cert Prep: Scrum Master",
+        "issuer": "LinkedIn Learning",
+        "year": "Oct 2023"
+      },
+      {
+        "name": "Business Analysis: Essential Tools and Techniques",
+        "issuer": "LinkedIn Learning",
+        "year": "Oct 2023"
+      }
+    ],
+    "initiatives": [
+      "TEDx Speaker — 'Untold Story of My Life' (Aug 2018)",
+      "Acclaimed pencil carving miniature micro-artist (Featured on SumanTV & Life Labs)",
+      "Published artist portfolio and community builder"
+    ]
+  },
+  "ian-tapiwa-chenjerai": {
+    "id": "ian-tapiwa-chenjerai",
+    "name": "Ian Tapiwa Chenjerai",
+    "role": "Foreign Client Management & International Project Head",
+    "badge": "Head of International Delivery & Client Management",
+    "company": "SkyWeb IT Solutions Pvt. Ltd.",
+    "location": "Cape Town, Western Cape, South Africa",
+    "image": "/assets/ian-portrait.jpg",
+    "linkedin": "https://www.linkedin.com/in/ian-chenjerai-a9b9a9384/",
+    "email": "IanTapiwaChenjerai@skywebinternational.com",
+    "headline": "Information Technology Specialist | Network Engineer | Midlands State University Honors | Cape Town, South Africa",
+    "summary": "Ian Tapiwa Chenjerai is Head of Foreign Client Management and International Projects at SkyWeb IT Solutions Pvt. Ltd., based in Cape Town, South Africa. With over 4+ years of specialized experience in IT infrastructure, enterprise network engineering, and cross-border project governance, Ian leads SkyWeb's international accounts across the African continent and EMEA territories. He holds a Bachelor of Commerce Honors in Information Systems (Grade 2.1) from Midlands State University and certifications in C# from Microsoft/freeCodeCamp and Microsoft 365. Ian has extensive hands-on expertise spanning Cisco layer-3 routing & switching (OSPF, EIGRP, BGP, Dot1Q), SD-WAN, VMware/Hyper-V virtualization, Linux system deployment, and enterprise Active Directory administration. His unique blend of enterprise infrastructure engineering and client management ensures seamless, zero-friction delivery for SkyWeb's global clientele.",
+    "quote": "Bridging continents with technology requires more than high-bandwidth networks — it demands unwavering reliability, cultural empathy, and proactive technical communication every single day.",
+    "keyMetrics": [
+      {
+        "value": "4+ Yrs",
+        "label": "IT Specialist Experience"
+      },
+      {
+        "value": "EMEA",
+        "label": "Cross-Border Client Management"
+      },
+      {
+        "value": "99.99%",
+        "label": "Network Infrastructure SLA"
+      },
+      {
+        "value": "Cisco L3",
+        "label": "Enterprise Routing & Virtualization"
+      }
+    ],
+    "focusAreas": [
+      "Foreign Client Relationship Management",
+      "International Project Governance",
+      "Enterprise Network Engineering (OSPF, EIGRP, SD-WAN)",
+      "Virtualization (VMware Workstation, Hyper-V)",
+      "Cloud Administration (Microsoft 365, Azure)",
+      "Cisco Layer 3 Switching & Hardware Routing"
+    ],
+    "skills": [
+      "Network Architecture (OSPF, EIGRP, BGP)",
+      "Active Directory & Windows Server",
+      "VMware Workstation & Hyper-V",
+      "Cisco Catalyst 3750 & 2900 Routers",
+      "SD-WAN & IPsec VPN",
+      "Ubuntu Linux & Shell Scripting",
+      "C# (Microsoft Certified)",
+      "International Project Coordination"
+    ],
+    "experience": [
+      {
+        "role": "Head of Foreign Client Management & International Projects",
+        "company": "SkyWeb IT Solutions Pvt. Ltd.",
+        "period": "2024 – Present",
+        "location": "Cape Town, Western Cape, South Africa",
+        "type": "International Leadership",
+        "description": "Managing international customer accounts, cross-border software deployments, and enterprise SLA delivery across African and EMEA markets. Facilitating high-touch collaboration between overseas stakeholders and Indian engineering teams."
+      },
+      {
+        "role": "Information Technology Specialist",
+        "company": "Ruziwo Cambridge Tutors",
+        "period": "Nov 2023 – Present",
+        "location": "City of Cape Town, Western Cape, South Africa",
+        "type": "Full-Time Specialist",
+        "description": "Managing Windows Server and Active Directory environments, deploying VMware and Hyper-V virtual machines with isolated VLAN broadcast domains. Built Cisco networking lab using Layer-3 Catalyst 3750 switches and 2900 series routers, configuring OSPF/EIGRP protocols, Dot1Q trunks, and DSCP Layer-3 QoS markings. Developing automation scripts in Python and Visual Basic."
+      },
+      {
+        "role": "Information Technology Help Desk Specialist",
+        "company": "Silo Food Industries Zimbabwe",
+        "period": "Jan 2021 – Jan 2022",
+        "location": "Harare, Zimbabwe",
+        "type": "Internship",
+        "description": "Administered Active Directory for 40+ workstations, configured IPv4/DHCP/WPA2 LANs, deployed Ubuntu 18.04 and Windows VMs with 802.1Q VLAN isolation, and configured Office 365 cloud backups for 30+ users, cutting downtime by 10% and network latency by 25%."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Commerce Honors in Information Systems, Information Technology",
+        "institution": "Midlands State University",
+        "year": "Aug 2019 – Aug 2023",
+        "grade": "Grade 2.1",
+        "details": "Honors degree in enterprise computing, information systems architecture, software engineering, and database management."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "C# Foundational Certification",
+        "issuer": "freeCodeCamp with Microsoft",
+        "credentialId": "fcc1003ccd2-05d4-407b-b4d5-e87566da1c6c-fcswm",
+        "year": "Aug 2024"
+      },
+      {
+        "name": "Microsoft 365 Certified: Fundamentals",
+        "issuer": "Microsoft",
+        "year": "May 2025"
+      }
+    ],
+    "initiatives": [
+      "Midlands State University Honors Graduate (Grade 2.1)",
+      "Microsoft 365 Certified Specialist",
+      "Enterprise network virtual lab builder with Cisco Catalyst hardware"
+    ]
+  }
+}

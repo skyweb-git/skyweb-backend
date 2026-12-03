@@ -1,0 +1,44 @@
+[
+  {
+    "title": "ArtArtist",
+    "category": "Digital Platform",
+    "tagline": "Creative & Artist Ecosystem Platform",
+    "desc": "A comprehensive digital platform dedicated to artists, illustrators, and collectors, supporting portfolio showcases, creator discovery, and community interactions.",
+    "impact": "Provides independent creators with structured digital portfolios and direct audience engagement channels."
+  },
+  {
+    "title": "Master Brush",
+    "category": "Digital Solutions",
+    "tagline": "Creative-Business Tools & Resources",
+    "desc": "A specialized platform engineered to deliver design toolkits, creative brush assets, and operational resources tailored for creative studios and digital artists.",
+    "impact": "Streamlines creative asset delivery with fast web-based preview and frictionless asset downloads."
+  },
+  {
+    "title": "Easy BG Remover",
+    "category": "AI Product",
+    "tagline": "Automated Image Background Removal",
+    "desc": "A single-purpose AI-powered computer vision product automating precise image background removal with edge refinement for e-commerce vendors and creators.",
+    "impact": "Automates repetitive visual asset extraction, processing product images with clean transparent backgrounds."
+  },
+  {
+    "title": "Craft Hindustan",
+    "category": "Digital Commerce",
+    "tagline": "Artisan Brand & Commerce Platform",
+    "desc": "A dedicated digital platform connecting regional Indian artisans with global buyers, featuring responsive catalog browsing, artisan attribution, and order pipelines.",
+    "impact": "Empowers traditional craft communities with direct digital market access and reliable checkout workflows."
+  },
+  {
+    "title": "Business Management Systems",
+    "category": "Enterprise Systems",
+    "tagline": "Sales Tracking & Operational Workflows",
+    "desc": "Custom operational software suites consolidating sales pipeline tracking, customer management, inventory control, and multi-department task dispatch into unified dashboards.",
+    "impact": "Replaces disconnected spreadsheets with centralized relational databases, role-based access, and real-time status visibility."
+  },
+  {
+    "title": "AI Character & Automation Initiatives",
+    "category": "Applied AI",
+    "tagline": "Assistants & Interactive Avatars",
+    "desc": "Specialized conversational assistants, intelligent workflow triggers, and interactive digital character experiences built for client platforms and consumer engagement.",
+    "impact": "Enables 24/7 automated inquiry triage and engaging interactive experiences grounded in structured knowledge bases."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "num": "01",
+    "title": "Discover & Architect",
+    "desc": "Technology strategy, architecture and product planning.",
+    "details": "We start by analyzing your business objectives, technical constraints, data flows, and security requirements to produce a comprehensive technical architecture blueprint."
+  },
+  {
+    "num": "02",
+    "title": "Engineer & Integrate",
+    "desc": "Software, AI, platforms and integrations.",
+    "details": "Agile, two-week sprint cycles with clean code, test-driven development, continuous integration, and transparent weekly staging deployments for continuous client review."
+  },
+  {
+    "num": "03",
+    "title": "Deploy & Secure",
+    "desc": "Cloud infrastructure, security and production systems.",
+    "details": "Rigorous load testing, security vulnerability scans, database indexing, and seamless production cloud deployment with zero downtime."
+  },
+  {
+    "num": "04",
+    "title": "Scale & Optimize",
+    "desc": "Optimization, automation, monitoring and continuous development.",
+    "details": "Continuous real-time observability, auto-scaling configurations, database optimization, and ongoing feature iterations as your user base and market footprint grow."
+  }
+]

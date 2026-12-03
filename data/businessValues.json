@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Operational Efficiency",
+    "icon": "Zap",
+    "desc": "Automating routine tasks, standardizing data flows, and eliminating manual spreadsheet tracking to save team hours and accelerate daily execution."
+  },
+  {
+    "title": "System Reliability",
+    "icon": "ShieldCheck",
+    "desc": "Engineering decoupled architectures, automated regression testing, and resilient cloud topologies that maintain stability through traffic fluctuations."
+  },
+  {
+    "title": "Long-Term Maintainability",
+    "icon": "Code2",
+    "desc": "Using strict type systems, clean directory conventions, standard open frameworks, and clear documentation to prevent technical debt and simplify maintenance."
+  },
+  {
+    "title": "Scalable Digital Growth",
+    "icon": "Rocket",
+    "desc": "Building systems on modular, horizontally expandable foundations so organizations can launch new features and onboard users without re-architecting."
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "software-engineering",
+    "title": "Software Engineering",
+    "desc": "Technology platforms engineered around your business — from internal systems and business applications to large-scale digital products.",
+    "details": "Custom backend microservices, robust REST & GraphQL APIs, resilient asynchronous event processing, and enterprise application architectures designed to handle millions of transactions reliably.",
+    "features": [
+      "Custom Web & Enterprise Applications",
+      "High-Throughput API Gateways",
+      "Scalable Microservices Architecture",
+      "Performance Profiling & Refactoring"
+    ]
+  },
+  {
+    "id": "ai-machine-learning",
+    "title": "AI & Machine Learning",
+    "desc": "AI-powered solutions that automate processes, analyze information, improve decision-making, and create new possibilities.",
+    "details": "From LLM integration and retrieval-augmented generation (RAG) pipelines to computer vision and predictive analytics, we bring practical AI that drives measurable efficiency.",
+    "features": [
+      "Enterprise LLM & Agent Pipelines",
+      "Predictive Analytics & Forecasting",
+      "Document Intelligence & OCR",
+      "Automated Decision Support Systems"
+    ]
+  },
+  {
+    "id": "cloud-infrastructure",
+    "title": "Cloud & Infrastructure",
+    "desc": "Reliable cloud environments, deployment systems, APIs, databases, security configurations, and infrastructure designed for scale.",
+    "details": "Multi-cloud architecture across AWS, DigitalOcean, and GCP. Automated CI/CD pipelines, container orchestration with Docker/Kubernetes, and zero-downtime deployments.",
+    "features": [
+      "Cloud Migration & Modernization",
+      "Terraform & Infrastructure-as-Code",
+      "Zero-Downtime CI/CD Pipelines",
+      "Database Replication & High Availability"
+    ]
+  },
+  {
+    "id": "digital-platforms",
+    "title": "Digital Platforms",
+    "desc": "Web and mobile platforms that connect businesses with customers, teams, partners, and services.",
+    "details": "Omnichannel digital experiences across web, progressive web apps (PWAs), and native iOS/Android mobile applications with unified state management and real-time synchronization.",
+    "features": [
+      "Cross-Platform Mobile Apps (React Native)",
+      "High-Conversion Web Portals",
+      "Partner Ecosystem Integrations",
+      "Real-Time Collaboration Engines"
+    ]
+  },
+  {
+    "id": "business-technology",
+    "title": "Business Technology",
+    "desc": "Technology solutions that improve everyday operations — including automation, dashboards, management systems, integrations, and enterprise workflows.",
+    "details": "Eliminate operational bottlenecks through tailored ERP integrations, automated data pipelines, real-time analytics dashboards, and workflow orchestration.",
+    "features": [
+      "Operations & Analytics Dashboards",
+      "ERP & CRM System Integrations",
+      "Automated Billing & Reporting",
+      "Workflow Orchestration & Auditing"
+    ]
+  },
+  {
+    "id": "technology-consulting",
+    "title": "Technology Consulting",
+    "desc": "Technical strategy, architecture, modernization, cloud migration, system integration, and technology planning for businesses.",
+    "details": "Direct architectural advisory from engineers trained at leading technical institutes. Comprehensive system audits, legacy modernization roadmaps, and fractional CTO leadership.",
+    "features": [
+      "Architecture & Security Audits",
+      "Legacy Modernization Roadmaps",
+      "Scalability & Cost Optimization",
+      "Technical Due Diligence"
+    ]
+  }
+]
